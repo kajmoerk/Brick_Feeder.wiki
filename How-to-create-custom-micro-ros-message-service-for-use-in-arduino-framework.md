@@ -21,6 +21,7 @@ colcon build
 source install/local_setup.bash
 ```
 ### 3. Then create and build firmware for your specific microcontroller (In this case i use esp32) 
+https://micro.ros.org/blog/2020/08/27/esp32/ 
 ```console
 ros2 run micro_ros_setup create_firmware_ws.sh freertos esp32
 ros2 run micro_ros_setup configure_firmware.sh int32_publisher -t udp -i [your local machine IP] -p 8888
@@ -29,8 +30,8 @@ ros2 run micro_ros_setup build_firmware.sh
 Confirm that you now have the following filesystem: microros_ws/firmware/mcu_ws
 
 ### 4. Next, follow this guide on how to create a custom msg:
-https://micro.ros.org/docs/tutorials/advanced/create_new_type/
-You can substitute the .msg file with .srv depending on if you want to create a custom message or service.
+https://micro.ros.org/docs/tutorials/advanced/create_new_type/ \
+You can substitute the .msg file with .srv depending on if you want to create a custom message or service. \
 Extra info about messages and service can be found here:
 https://docs.ros.org/en/foxy/Tutorials/Custom-ROS2-Interfaces.html 
 
@@ -59,3 +60,7 @@ my_custom_message__msg__MyCustomMessage msg;
 msg.byte_test = 3;
 msg.uint32_test = 42;
 ```
+Extra information for troubleshooting can be found here: \
+[ Cannot create a custom micro-ROS type following the tutorial. #193 ](https://github.com/micro-ROS/micro_ros_setup/issues/193) \
+[Video guide for setup of custom msg.](https://asciinema.org/a/ERulP9hCXpkzPgpS0eKXPcozz) \
+[ Custom messages/services generation #14 ](https://github.com/micro-ROS/micro_ros_arduino/issues/14)
