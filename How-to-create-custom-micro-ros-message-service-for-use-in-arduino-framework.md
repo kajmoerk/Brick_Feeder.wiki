@@ -45,6 +45,9 @@ ros2 run micro_ros_setup build_firmware.sh
 If you build a message you should have a msg folder in it. If you build a service you should have a srv folder in it.
 ### 7. Now copy <YOUR_FOLDER_NAME> including everything in it to your arduino or platformio micro-ros-arduino src library.
 
+If you have not already, then you need to setup the Arduino IDE or platformIO to be able to compile the micro-ros library \
+For platformtIO you can follow this guide [link](https://github.com/kajMork/Brick_Feeder/wiki/Setup-PlatformIO-with-micro-ros-arduino-(for-esp32)) \
+
 I use platformio and i found my library at:
 /home/<YOUR_USERNAME>/Documents/PlatformIO/Projects/micro_ros_test_dev/.pio/libdeps/nodemcu-32s/micro_ros_arduino/src
 
