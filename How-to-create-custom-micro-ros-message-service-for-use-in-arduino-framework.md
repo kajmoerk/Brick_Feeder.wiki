@@ -67,3 +67,7 @@ Extra information for troubleshooting can be found here: \
 [ Cannot create a custom micro-ROS type following the tutorial. #193 ](https://github.com/micro-ROS/micro_ros_setup/issues/193) \
 [Video guide for setup of custom msg.](https://asciinema.org/a/ERulP9hCXpkzPgpS0eKXPcozz) \
 [ Custom messages/services generation #14 ](https://github.com/micro-ROS/micro_ros_arduino/issues/14)
+
+sudo docker run --rm -v $(pwd):/project --env MICROROS_LIBRARY_FOLDER=extras microros/micro_ros_static_library_builder:latest -p eps32
+
+
