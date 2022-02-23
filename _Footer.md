@@ -1,4 +1,4 @@
-##Best order to follow the guides in:
+## Best order to follow the guides in:
 
 ### 1. [Setup PlatformIO with micro ros arduino (for esp32)](https://github.com/kajMork/Brick_Feeder/wiki/Setup-PlatformIO-with-micro-ros-arduino-(for-esp32))
 
