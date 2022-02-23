@@ -11,7 +11,7 @@ docker run -it --rm --net=host microros/micro-ros-agent:galaxy udp4 --port 8888 
 This begins a docker agent that communicates over UDP protocol at the local IP of the pc and on port 8888.
 This IP and port should match the same you have written in your Micro-ros program.
 
-### 2. Next we activate the middleware eProsima Fast DDS in ROS2
+### 2. Next we activate the middleware eProsima Fast DDS in ROS2 in a new terminal.
 ```console
 sudo apt install ros-galactic-rmw-fastrtps-cpp
 export RMW_IMPLEMENTATION=rmw_fastrtps_cpp
