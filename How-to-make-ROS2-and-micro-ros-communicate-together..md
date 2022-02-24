@@ -6,7 +6,7 @@ For this guide, it is assumed that you have a working ROS2 node (publisher/subsc
 
 ### 1. First we need to start the agent.
 ```console
-docker run -it --rm --net=host microros/micro-ros-agent:galaxy udp4 --port 8888 -v6
+docker run -it --rm --net=host microros/micro-ros-agent:galactic udp4 --port 8888 -v6
 ```
 This begins a docker agent that communicates over UDP protocol at the local IP of the pc and on port 8888.
 This IP and port should match the same you have written in your micro-ros program.
