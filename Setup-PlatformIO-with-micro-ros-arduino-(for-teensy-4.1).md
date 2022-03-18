@@ -21,3 +21,8 @@ build_flags =
     -l libmicroros
     
 ```
+``` console
+export RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+export ROS_DOMAIN=0
+docker run -it --rm -v /dev:/dev --privileged --net=host microros/micro-ros-agent:galactic serial --dev /dev/ttyACM0 -v6
+```
