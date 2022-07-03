@@ -2,7 +2,7 @@ First of all, ROS2 and micro-ros do not inherently work together.
 Micro-ros uses the eProsima Micro XRCE-DDS protocol which requires a server/agent that acts on behalf of all the connected clients (microcontrollers with Micro-ros).
 More information can be found [here.](https://micro.ros.org/docs/concepts/middleware/Micro_XRCE-DDS/) \
 
-For this guide, it is assumed that you have a working ROS2 node (publisher/subscriber/service/etc.) on a pc and a working (publisher/subscriber/service/etc.) on your microcontroller.
+For this guide, it is assumed that you have a working ROS2 node (publisher/subscriber/service/etc.) on a pc and a working (publisher/subscriber/service/etc.) on your microcontroller. It is also assumed that the pc has docker installed and is logged in as well.
 
 ### 1. First we need to start the agent.
 ```console
